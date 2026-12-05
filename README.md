@@ -38,8 +38,6 @@ I hold a **BSc (Hons) in Computer Science, Data Analytics & Data Science** (Firs
 - Built Power BI dashboards that gave stakeholders self-service visibility of operational KPIs.
 - Worked in Agile/Scrum teams with stakeholders across Malaysia and Japan.
 
-**Freelance Customer Support Assistant · Algiers Telecom** · Remote · Dec 2024 – May 2025
-Arabic and English support across chat, email and messaging, plus translation of support content.
 
 ## 🚀 Featured projects
 
