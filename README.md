@@ -1,21 +1,97 @@
-# 💫 About Me:
-I'm a Junior Data Engineer passionate about building efficient data pipelines, transforming raw data into meaningful insights, and developing data-driven solutions.<br><br>**Technologies & Tools:**<br>- Python, SQL, PySpark<br>- ETL/ELT & Data Pipelines<br>- Power BI & Tableau<br>- Pandas & Data Analytics<br>- SQL Server & SSIS<br>- Git, Docker & Linux<br><br>Always learning, building, and exploring new technologies in data engineering.<br><br>📍 Algeria | Open to relocation.
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" width="100%" alt="Rania Kherba — Data Engineer, Data Analyst and Data Scientist based in Algiers, Algeria. Focus: ETL/ELT pipelines, BI dashboards and machine-learning models.">
+</picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/rania-kherba-527a06283) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ran.work.kh@gmail.com) 
+<br>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Snowflake](https://img.shields.io/badge/snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Rania-k&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Rania-k&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rania-k&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rania--k.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=22D3EE)](https://rania-k.github.io/portfolio_v2)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rania%20Kherba-0F172A?style=flat-square&logo=linkedin&logoColor=22D3EE)](https://www.linkedin.com/in/rania-kherba-527a06283)
+[![Email](https://img.shields.io/badge/Email-ran.work.kh%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=22D3EE)](mailto:ran.work.kh@gmail.com)
+[![Tableau](https://img.shields.io/badge/Live%20dashboard-MENA%20Macro%20Monitor-0F172A?style=flat-square&logo=tableau&logoColor=22D3EE)](https://public.tableau.com/app/profile/rania.kh2715/viz/MENAMacroMonitor/MENAMacromonitor)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
----
-[![](https://komarev.com/ghpvc/?username=Rania-k&icon=4&color=2)](https://visitcount.itsvg.in)
+## Hi, I'm Rania 👋
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I'm a data engineer and analyst who likes the whole path from raw data to a decision: building the pipeline, checking the numbers, and putting the result in a dashboard or a model that holds up on unseen data.
+
+I hold a **BSc (Hons) in Computer Science, Data Analytics & Data Science** (First Class Honours, CGPA 3.79/4.00) and spent eight months as a **Data Engineering Intern at Teleperformance Malaysia**, working on pipelines for global client accounts. I'm based in Algiers, Algeria, available immediately and open to relocation.
+
+## 🧭 Focus
+
+- **Data engineering**: ETL/ELT pipelines, data validation and data-quality checks, SQL performance tuning
+- **Analytics & BI**: KPI reporting, Power BI and Tableau dashboards, automated alerting
+- **Machine learning**: credit-risk and attrition modelling, leakage checks, explainability (SHAP), calibration
+- **Applied economics**: macro data pipelines and time-series analysis for MENA economies
+
+## 💼 Experience
+
+**Data Engineering Intern · Teleperformance Malaysia** · Kuala Lumpur · Aug 2025 – Mar 2026
+
+- Designed and maintained ETL/ELT pipelines (SQL Server, SSIS, Python) processing **100K+ records per day** for global client accounts including Meta and Amazon.
+- Improved query performance by **~30%** through indexing and stored-procedure optimisation.
+- Automated data ingestion with PowerShell and supported cloud workflows on Azure Data Factory and Azure Databricks.
+- Built Power BI dashboards that gave stakeholders self-service visibility of operational KPIs.
+- Worked in Agile/Scrum teams with stakeholders across Malaysia and Japan.
+
+**Freelance Customer Support Assistant · Algiers Telecom** · Remote · Dec 2024 – May 2025
+Arabic and English support across chat, email and messaging, plus translation of support content.
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[MENA Macro Database / Monitor](https://github.com/Rania-k/Mena_Macro_Database)** · [live dashboard](https://public.tableau.com/app/profile/rania.kh2715/viz/MENAMacroMonitor/MENAMacromonitor) | Automated pipeline that pulls IMF World Economic Outlook data for Algeria and 5 MENA peers into a versioned SQLite database, with validation checks, an Excel workbook and an interactive Tableau Public dashboard. | Python · SQLite · Excel · Tableau |
+| **[African Credit Scoring (Zindi)](https://github.com/Rania-k/african-credit-scoring)** | Leakage-aware credit default model. XGBoost reaches **ROC-AUC 0.88** on approval-time features and catches 61% of defaults in the riskiest 10% of loans. I found target leakage that inflated naive scores to 0.99, compared Logistic Regression, XGBoost and a PyTorch residual net, and added SHAP reason codes, probability calibration and a cost-based approval cut-off. | Python · XGBoost · PyTorch · SHAP |
+| **[Employee Attrition Prediction](https://github.com/Rania-k/Employee-Attrition-Prediction)** | Leakage-free pipeline on the (fictional) IBM HR Analytics dataset. Logistic Regression scored **ROC-AUC 0.84** in cross-validation and **0.82** on the hold-out set, beating Random Forest and XGBoost. The riskiest 20% of employees contain 60% of leavers; overtime is the top driver. Includes SHAP, a lift table and a fairness check. | Python · scikit-learn · SHAP |
+| **[Algeria Oil & Inflation](https://github.com/Rania-k/Algeria_oil_inflation)** | How oil prices and the dinar exchange rate pass through to inflation in Algeria, using monthly IMF data from 2005 to 2026 (unit-root tests and a pass-through regression with Newey-West errors). | Python · statsmodels · IMF data |
+
+## 🛠️ Stack
+
+**Languages** &nbsp;
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=22D3EE)
+![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square)
+![R](https://img.shields.io/badge/R-0F172A?style=flat-square&logo=r&logoColor=22D3EE)
+![PowerShell](https://img.shields.io/badge/PowerShell-0F172A?style=flat-square&logo=powershell&logoColor=22D3EE)
+
+**Data engineering** &nbsp;
+![SQL Server](https://img.shields.io/badge/SQL%20Server-0F172A?style=flat-square&logo=microsoftsqlserver&logoColor=22D3EE)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=22D3EE)
+![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=22D3EE)
+![SSIS](https://img.shields.io/badge/SSIS-0F172A?style=flat-square)
+![PySpark](https://img.shields.io/badge/PySpark-0F172A?style=flat-square&logo=apachespark&logoColor=22D3EE)
+![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-0F172A?style=flat-square&logo=microsoftazure&logoColor=22D3EE)
+![Databricks](https://img.shields.io/badge/Azure%20Databricks-0F172A?style=flat-square&logo=databricks&logoColor=22D3EE)
+
+**Analytics & BI** &nbsp;
+![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&logo=powerbi&logoColor=22D3EE)
+![Tableau](https://img.shields.io/badge/Tableau-0F172A?style=flat-square&logo=tableau&logoColor=22D3EE)
+![Excel](https://img.shields.io/badge/Excel-0F172A?style=flat-square&logo=microsoftexcel&logoColor=22D3EE)
+![Pandas](https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=22D3EE)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0F172A?style=flat-square)
+
+**Machine learning** &nbsp;
+![XGBoost](https://img.shields.io/badge/XGBoost-0F172A?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=22D3EE)
+![PyTorch](https://img.shields.io/badge/PyTorch-0F172A?style=flat-square&logo=pytorch&logoColor=22D3EE)
+![Keras](https://img.shields.io/badge/Keras-0F172A?style=flat-square&logo=keras&logoColor=22D3EE)
+![SHAP](https://img.shields.io/badge/SHAP-0F172A?style=flat-square)
+
+## 🎓 Education & certifications
+
+- **BSc (Hons) Computer Science, Data Analytics & Data Science** · Albukhary International University, Malaysia · 2023 – 2026
+  First Class Honours, CGPA 3.79/4.00 · Dean's List for 6 consecutive semesters · merit-based scholarship
+- **Classes préparatoires** (2-year engineering preparatory programme) · École Nationale Polytechnique d'Alger · 2021 – 2023
+- AWS Machine Learning Certification · Google Data Analysis with R Programming · Harvard CS50
+
+## 🌍 Languages
+
+Arabic (native) · English (fluent) · French (C1)
+
+## 📫 Connect
+
+I'm open to data engineering, data analyst and data science roles. The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/rania-kherba-527a06283) or [ran.work.kh@gmail.com](mailto:ran.work.kh@gmail.com). More work is on my [portfolio](https://rania-k.github.io/portfolio_v2).
